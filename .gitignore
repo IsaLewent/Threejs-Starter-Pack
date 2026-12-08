@@ -1,0 +1,36 @@
+# Bağımlılıklar
+node_modules/
+
+# Build çıktısı
+dist/
+dist-ssr/
+
+# Loglar
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Ortam değişkenleri (gizli anahtarlar)
+.env
+.env.*
+!.env.example
+
+# Editör ve sistem dosyaları
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.sw?
+
+# Vercel
+.vercel/
+
+# Önbellek
+.cache/
+.parcel-cache/
+*.tsbuildinfo

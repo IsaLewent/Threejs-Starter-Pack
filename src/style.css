@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  background-color: #211d20;
+  overflow: hidden;
+}
+
+canvas.webgl {
+  position: fixed;
+  top: 0;
+  left: 0;
+}
